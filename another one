@@ -1,0 +1,7 @@
+SUPABASE_URL=https://kehhmuschzlvrsuogoly.supabase.co
+SUPABASE_ANON_KEY=sb_publishable_3-mMkyKRqeTwGSaDN3AnEQ_fLQVnCP6
+SUPABASE_SERVICE_ROLE_KEY=<your_service_role_key>
+FOOTBALL_DATA_API_KEY=98103fdf5a2f4285b4b73dca49bbb719
+VITE_SUPABASE_URL=https://kehhmuschzlvrsuogoly.supabase.co
+VITE_SUPABASE_ANON_KEY=sb_publishable_3-mMkyKRqeTwGSaDN3AnEQ_fLQVnCP6
+CRON_SECRET=your_random_secret_here
